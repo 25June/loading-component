@@ -1,0 +1,33 @@
+// Loading Component SCSS Module
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.loading {
+  @include flex-center;
+  height: 100%;
+  width: 100%;
+  transition: all 0.25s ease-in-out;
+  position: absolute;
+
+  &.show {
+    z-index: $z-index-overlay;
+    background-color: rgba(255, 255, 255, 0.9);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  &.hide {
+    z-index: -1;
+    background-color: transparent;
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+.component {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  transition: all 0.25s ease-in-out;
+  min-height: 32px;
+}

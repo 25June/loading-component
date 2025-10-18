@@ -1,0 +1,40 @@
+// Loading Component SCSS Module
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.loading {
+  @include flex-center;
+  height: 100%;
+  width: 100%;
+  transition: all 0.25s ease-in-out;
+  min-height: 48px;
+
+  &.show {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  &.hide {
+    opacity: 0;
+    visibility: hidden;
+    max-height: 0 !important;
+  }
+}
+
+.component {
+  height: 100%;
+  width: 100%;
+  transition: all 0.25s ease-in-out;
+
+  &.show {
+    opacity: 1;
+    visibility: visible;
+    // max-height: 100%;
+  }
+
+  &.hide {
+    opacity: 0;
+    visibility: hidden;
+    max-height: 0 !important;
+  }
+}
